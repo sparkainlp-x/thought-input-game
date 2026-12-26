@@ -1,0 +1,30 @@
+{
+  "access_right": "open",
+  "creators": [
+    {
+      "affiliation": "Spark AI NLP, Fredericton, New Brunswick, Canada",
+      "name": "Brisson, Jean-Fran\u00e7ois",
+      "orcid": "0009-0000-9778-5374"
+    }
+  ],
+  "description": "<p>The door stays closed when we are not sure. SYNTHETIC browser game: draw a 12x12 pattern; a toy associative memory recalls it from a fragment, or a refusing gate says no. Not mind-reading, not a BCI, not an optical hologram. Classical toy. Zero external replication so far. FAILs and negative results are kept in the repository.</p>",
+  "keywords": [
+    "synthetic",
+    "classical toy",
+    "negative results",
+    "reproducible",
+    "zero external replication"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/sparkainlp-x/thought-input-game",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "title": "Thought input game (classical toy, synthetic)",
+  "upload_type": "software",
+  "version": "0.1.0",
+  "license": "AGPL-3.0-only"
+}
